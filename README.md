@@ -1,34 +1,44 @@
-# Sales-Dashboard
-This project focuses on analyzing a sales dataset using SQL for data extraction and Power BI for building interactive dashboards and generating business insights.
-
+# Hospital-summary
 🔍 What I Did:
 🗄 Data Extraction & Analysis (SQL)
-Explored the dataset using SQL queries
+Queried hospital dataset to analyze patient and operational data
 Applied:
-GROUP BY for aggregations
-WHERE for filtering data
-ORDER BY for sorting results
-Aggregate functions like SUM, COUNT
+GROUP BY for aggregating metrics
+WHERE for filtering (e.g., departments, patient status)
+ORDER BY for ranking insights
 Calculated key metrics such as:
-Total Revenue
-Total Sales Volume
-Performance by category, product, and region
+Total Patients
+Number of Admissions & Discharges
+Average Length of Stay
+Department-wise patient distribution
 🔄 Data Cleaning & Preparation
-Cleaned the dataset by handling missing values and duplicates
-Standardized data formats (dates, categories, numeric values)
-Ensured data consistency before visualization
+Handled missing and inconsistent patient records
+Standardized formats (dates, departments, medical categories)
+Ensured data accuracy and consistency before visualization
 📊 Data Visualization (Power BI)
-Built an interactive dashboard to present insights effectively
-Designed visuals such as:
-Sales trends over time
-Category and product performance
-Regional analysis
-Implemented slicers and filters for dynamic exploration
+Built an interactive hospital dashboard
+Designed visuals including:
+Patient distribution by department
+Admission vs discharge trends
+Bed occupancy insights
+Daily/Monthly patient flow
+Added slicers for dynamic filtering (e.g., department, time period)
 📈 Key Insights:
-Identified top-performing categories and products
-Analyzed trends and seasonality in sales
-Compared performance across different regions
-Highlighted key factors affecting revenue
+Identified departments with high patient load
+Analyzed trends in admissions and discharges
+Highlighted average patient stay duration
+Provided insights to improve hospital resource management
 🛠 Tools Used:
 SQL Server
 Power BI
+💡 Project Objective:
+
+To provide a comprehensive overview of hospital performance and support:
+
+Better resource allocation
+Improved patient flow management
+Data-driven healthcare decisions
+🚀 Business Recommendations:
+Optimize resource allocation in high-demand departments
+Reduce patient wait time by improving workflow efficiency
+Monitor patient stay duration to increase bed availability
